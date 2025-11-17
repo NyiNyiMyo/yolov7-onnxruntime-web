@@ -1,4 +1,4 @@
-# YOLOv7 on onnxruntime-web
+# YOLOv7 onnx on web
 
 <p align="center">
   <img src="./sample.png" />
