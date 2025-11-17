@@ -20,6 +20,8 @@ Serving YOLOv7 in browser using onnxruntime-web with `wasm` backend.
 git clone https://github.com/Hyuto/yolov7-onnxruntime-web.git
 cd yolov7-onnxruntime-web
 yarn install # Install dependencies
+# or
+npm install
 ```
 
 ## Scripts
@@ -27,6 +29,8 @@ yarn install # Install dependencies
 ```bash
 yarn start # Start dev server
 yarn build # Build for productions
+# or 
+npm start
 ```
 
 ## Model
