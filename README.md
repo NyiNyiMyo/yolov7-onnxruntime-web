@@ -11,10 +11,6 @@
 
 ---
 
-**[Playground](https://hyuto.github.io/yolov7-onnxruntime-web/)**
-
----
-
 Object Detection application right in your browser.
 Serving YOLOv7 in browser using onnxruntime-web with `wasm` backend.
 
@@ -24,6 +20,8 @@ Serving YOLOv7 in browser using onnxruntime-web with `wasm` backend.
 git clone https://github.com/Hyuto/yolov7-onnxruntime-web.git
 cd yolov7-onnxruntime-web
 yarn install # Install dependencies
+# or
+npm install
 ```
 
 ## Scripts
@@ -31,6 +29,8 @@ yarn install # Install dependencies
 ```bash
 yarn start # Start dev server
 yarn build # Build for productions
+# or 
+npm start
 ```
 
 ## Model
