@@ -11,10 +11,6 @@
 
 ---
 
-**[Playground](https://hyuto.github.io/yolov7-onnxruntime-web/)**
-
----
-
 Object Detection application right in your browser.
 Serving YOLOv7 in browser using onnxruntime-web with `wasm` backend.
 
